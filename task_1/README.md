@@ -31,5 +31,7 @@
 
 ## Быстрый старт
 git clone https://github.com/No1d3d/TestTaskAVETECH
+
 cd TestTaskAVETECH/task1
+
 docker-compose up --build
